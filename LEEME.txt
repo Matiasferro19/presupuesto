@@ -1,0 +1,29 @@
+PRESUPUESTOS DEL TALLER
+
+Archivos
+- index.html: la aplicación (panel del mecánico y vista del cliente).
+- hoja-de-presupuesto.html: hoja en blanco para imprimir y completar a mano.
+
+Probar en la computadora
+Doble clic en index.html. Se puede cargar un presupuesto y usar "Vista del cliente".
+
+Publicar (necesario para que el cliente abra el link)
+Opción fácil: entrar a https://app.netlify.com/drop, arrastrar la carpeta Presupuesto
+y crear una cuenta gratuita para que el sitio no se borre.
+Otra opción: GitHub Pages.
+Después, usar siempre la dirección publicada, no el archivo de la computadora.
+
+Cómo se usa
+1. Cargar una sola vez los datos del taller.
+2. Cargar cliente, vehículo y renglones.
+3. "Enviar por WhatsApp" abre el chat del cliente con el mensaje y el link. Tocar Enviar.
+4. El cliente abre el link y toca Aceptar, Consulta o No acepto. Se abre WhatsApp con
+   la respuesta escrita hacia el taller.
+5. El mecánico cambia el estado a mano en el Historial.
+
+Importante
+- El historial se guarda en el navegador de ese teléfono o computadora. No se sincroniza.
+  Usar "Guardar copia de seguridad" seguido.
+- El presupuesto viaja dentro del link: quien tenga el link puede ver sus datos.
+- Si se corrige un presupuesto, hay que volver a enviarlo: el link viejo no cambia.
+- Antes de aceptar un trabajo, comparar el total del mensaje con el del historial.

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Hoja de presupuesto</title>
+<style>
+@page{size:A4;margin:14mm}
+body{font-family:Segoe UI,Arial,sans-serif;max-width:180mm;margin:0 auto;color:#1c2430}
+h1{color:#1d3557;border-bottom:4px solid #e76f00;padding-bottom:6px;font-size:20pt}
+p{margin:9px 0}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{border:1px solid #999;height:8mm;padding:0 6px;text-align:left}
+th{background:#eef1f5}
+</style>
+</head>
+<body>
+<h1>PRESUPUESTO N° ______</h1>
+<p><b>Taller:</b> __________________________  <b>WhatsApp:</b> __________________</p>
+<p><b>Dirección:</b> _______________________  <b>CUIT:</b> ______________________</p>
+<p><b>Fecha:</b> ___/___/______  <b>Válido hasta:</b> ___/___/______</p>
+<p><b>Cliente:</b> _________________________  <b>Teléfono:</b> __________________</p>
+<p><b>Vehículo:</b> ____________  <b>Patente:</b> ____________  <b>Km:</b> ____________</p>
+<p><b>Trabajo pedido:</b> _______________________________________________________</p>
+<table id="t">
+<tr><th style="width:52%">Repuesto / mano de obra</th><th>Cant.</th><th>Precio unit.</th><th>Importe</th></tr>
+</table>
+<script>for(let i=0;i<14;i++)document.getElementById('t').insertRow().innerHTML='<td></td><td></td><td></td><td></td>'</script>
+<h2 style="text-align:right">TOTAL: $ ______________</h2>
+<p><b>Observaciones:</b> _______________________________________________________</p>
+<p style="margin-top:36px"><b>Firma del cliente:</b> ___________________________</p>
+</body>
+</html>
