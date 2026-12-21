@@ -1,0 +1,70 @@
+/* ===== Colores (tema rojo, gris y negro) ===== */
+:root {
+  --negro: #111214;
+  --rojo: #d71920;
+  --texto: #17181a;
+  --gris: #e4e5e8;
+  --fondo: #e9eaec;
+  --linea: #dcdde1;
+}
+
+/* ===== Base ===== */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", Arial, sans-serif; background: var(--fondo); color: var(--texto); }
+main { max-width: 760px; margin: 0 auto; padding: 14px; }
+[hidden] { display: none !important; }
+
+/* ===== Encabezado ===== */
+header { background: linear-gradient(135deg, #0b0b0c, #2b2d31); color: #fff; padding: 20px 16px; border-bottom: 4px solid var(--rojo); }
+header h1 { max-width: 732px; margin: 0 auto; font-size: 1.3rem; font-weight: 800; letter-spacing: .02em; text-transform: uppercase; }
+
+/* ===== Tarjetas y títulos ===== */
+section, .hoja, details { background: #fff; border-radius: 18px; padding: 18px; margin-bottom: 14px; box-shadow: 0 1px 2px #0000000f, 0 8px 24px #0000000f; }
+.hoja { border-top: 6px solid var(--rojo); }
+h2 { font-size: 1rem; margin: 0 0 10px; }
+h2, summary { color: var(--negro); font-weight: 800; }
+section > h2 { border-left: 4px solid var(--rojo); padding-left: 10px; }
+summary { cursor: pointer; }
+
+/* ===== Formularios ===== */
+label { display: block; font-size: .8rem; font-weight: 600; color: #4a4d53; margin-top: 12px; }
+input, textarea, select { width: 100%; margin-top: 4px; padding: 10px; font: inherit; color: var(--texto); background: #f4f4f6; border: 1.5px solid transparent; border-radius: 12px; }
+input:focus, textarea:focus, select:focus { outline: 0; background: #fff; border-color: var(--rojo); box-shadow: 0 0 0 3px #d7192026; }
+.dos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0 10px; }
+.item { display: grid; grid-template-columns: 1fr 70px 110px 40px; gap: 6px; margin-bottom: 6px; padding-bottom: 8px; border-bottom: 1px dashed var(--linea); }
+.item select { grid-column: 1 / -1; }
+
+/* ===== Botones ===== */
+button, .btn { display: inline-block; border: 0; border-radius: 12px; padding: 13px 18px; font: inherit; font-weight: 700; text-align: center; text-decoration: none; cursor: pointer; background: var(--negro); color: #fff; transition: filter .15s, transform .05s; }
+button:hover, .btn:hover { filter: brightness(1.12); }
+button:active, .btn:active { transform: scale(.98); }
+button:focus-visible, .btn:focus-visible, summary:focus-visible { outline: 3px solid #d7192080; outline-offset: 2px; }
+.principal { background: var(--rojo); box-shadow: 0 6px 16px #d7192040; }
+.gris { background: var(--gris); color: var(--texto); }
+.acciones { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+#enviar, #vista .principal { flex: 1 0 100%; }
+
+/* ===== Presupuesto ===== */
+table { width: 100%; border-collapse: collapse; font-size: .9rem; margin-top: 10px; }
+th, td { padding: 7px 4px; border-bottom: 1px solid var(--linea); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+th { background: var(--negro); color: #fff; padding: 9px 6px; }
+.n { text-align: right; white-space: nowrap; }
+.total { text-align: right; font-size: 1.4rem; font-weight: 800; background: var(--negro); color: #fff; border-radius: 14px; padding: 14px 16px; margin-top: 14px; }
+.pre { white-space: pre-wrap; }
+
+/* ===== Avisos e historial ===== */
+.aviso { background: #fdecec; border: 1px solid var(--rojo); border-radius: 8px; padding: 10px; margin-bottom: 14px; font-size: .9rem; }
+.chico { font-size: .82rem; color: #566; }
+.hist { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; border-bottom: 1px solid var(--linea); padding: 8px 0; }
+.hist div { flex: 1; min-width: 170px; }
+.hist select { width: auto; }
+.hist button { padding: 7px 10px; font-size: .82rem; }
+
+/* ===== Impresión ===== */
+@media print {
+  header, .noprint { display: none !important; }
+  body { background: #fff; }
+  .hoja { box-shadow: none; border: 0; padding: 0; }
+  th, .total { background: #fff; color: #000; }
+  .total { border-top: 2px solid #000; border-radius: 0; }
+}

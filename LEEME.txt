@@ -1,7 +1,10 @@
 PRESUPUESTOS DEL TALLER
 
 Archivos
-- index.html: la aplicación (panel del mecánico y vista del cliente).
+- index.html: la estructura de la página (panel del mecánico y vista del cliente).
+- estilos.css: colores y diseño.
+- app.js: funcionamiento (presupuestos, historial y WhatsApp).
+  Los tres tienen que estar juntos en la misma carpeta.
 - hoja-de-presupuesto.html: hoja en blanco para imprimir y completar a mano.
 
 Probar en la computadora
